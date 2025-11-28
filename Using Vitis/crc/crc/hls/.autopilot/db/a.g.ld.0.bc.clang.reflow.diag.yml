@@ -1,0 +1,21 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_mykernel_ir
+Args:            
+  - Callee:          'mykernel(ap_uint<128>, ap_uint<4>&)'
+    DebugLoc:        { File: ../design.cpp, Line: 3, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_mykernel_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        CRC_LOOP
+  - String:          '> at '
+  - LoopLoc:         '../design.cpp:12:15'
+  - String:          ' '
+...

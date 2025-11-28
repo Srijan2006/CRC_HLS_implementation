@@ -1,0 +1,57 @@
+  **** HLS Build v2024.2 5238294
+INFO: [HLS 200-2005] Using work_dir E:/CRCverilogHLS/crc/crc 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'syn.file=E:/CRCverilogHLS/design.cpp' from E:/CRCverilogHLS/crc/hls_config.cfg(7)
+INFO: [HLS 200-10] Adding design file 'E:/CRCverilogHLS/design.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=E:/CRCverilogHLS/testbench.cpp' from E:/CRCverilogHLS/crc/hls_config.cfg(8)
+INFO: [HLS 200-10] Adding test bench file 'E:/CRCverilogHLS/testbench.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from E:/CRCverilogHLS/crc/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'part=xc7z020clg400-3' from E:/CRCverilogHLS/crc/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-3'
+INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=0' from E:/CRCverilogHLS/crc/hls_config.cfg(9)
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from E:/CRCverilogHLS/crc/hls_config.cfg(5)
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+   Compiling ../../../../../testbench.cpp in debug mode
+   Compiling ../../../../../design.cpp in debug mode
+   Generating csim.exe
+In file included from ../../../../../testbench.cpp:2:
+In file included from C:/Vitis/2024.2/include/ap_int.h:10:
+In file included from C:/Vitis/2024.2/include/etc/ap_common.h:658:
+In file included from C:/Vitis/2024.2/include/etc/ap_private.h:68:
+In file included from C:/Vitis/2024.2/include/hls_half.h:26:
+In file included from C:/Vitis/2024.2/include/etc/hls_half_fpo.h:19:
+In file included from C:/Vitis/2024.2/include/hls_fpo.h:140:
+In file included from C:/Vitis/2024.2/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Vitis/2024.2/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Vitis/2024.2/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../../design.cpp:1:
+In file included from C:/Vitis/2024.2/include/ap_int.h:10:
+In file included from C:/Vitis/2024.2/include/etc/ap_common.h:658:
+In file included from C:/Vitis/2024.2/include/etc/ap_private.h:68:
+In file included from C:/Vitis/2024.2/include/hls_half.h:26:
+In file included from C:/Vitis/2024.2/include/etc/hls_half_fpo.h:19:
+In file included from C:/Vitis/2024.2/include/hls_fpo.h:140:
+In file included from C:/Vitis/2024.2/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Vitis/2024.2/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Vitis/2024.2/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+ERROR: Hi(13548)out of bound(4) in range()
+@E Simulation failed: Function 'main' returns nonzero value '3'.
+ERROR: [SIM 211-100] 'csim_design' failed: nonzero return value.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+ERROR: 4
+INFO: [HLS 200-112] Total CPU user time: 3 seconds. Total CPU system time: 2 seconds. Total elapsed time: 22.243 seconds; peak allocated memory: 162.617 MB.

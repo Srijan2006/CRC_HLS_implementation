@@ -1,0 +1,12 @@
+{
+  "name": "crc",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "crc"
+  },
+  "template": "empty_hls_component"
+}

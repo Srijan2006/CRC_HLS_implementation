@@ -1,0 +1,2 @@
+XILINX_VITIS='C:\Vitis\2024.2'
+cmdline: 'C:\Vitis\2024.2\bin\xcd.bat' -p 52300 -t 23053c39-c619-11f0-a89f-189341d9e81e

@@ -1,0 +1,7 @@
+sv work "glbl.v"
+sv xil_defaultlib "mykernel.autotb.v"
+sv xil_defaultlib "mykernel.v"
+sv xil_defaultlib "mykernel_bitselect_1ns_132ns_32ns_1_1_1.v"
+sv xil_defaultlib "mykernel_flow_control_loop_pipe.v"
+sv xil_defaultlib "dataflow_monitor.sv"
+

@@ -1,0 +1,3 @@
+relativeroot=E:/CRCverilogHLS/crc
+original_argv=--mode hls --cosim --config E:\CRCverilogHLS\crc\hls_config.cfg --work_dir crc 
+

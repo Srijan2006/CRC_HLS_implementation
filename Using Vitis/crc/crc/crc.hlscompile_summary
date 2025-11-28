@@ -1,0 +1,245 @@
+<ENTRY>
+{
+ "thisFile": "E:/CRCverilogHLS\\crc\\crc\\crc.hlscompile_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "11/20/25 23:06:05",
+ "timestampMillis": "1763660165238",
+ "buildStep": {
+  "cmdId": "76d54290-1ca6-4fbf-8982-a99c59d64274",
+  "name": "v++",
+  "logFile": "E:/CRCverilogHLS\\crc\\crc\\logs\\crc.steps.log",
+  "commandLine": "C:/Vitis/2024.2/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config E:\\CRCverilogHLS\\crc\\hls_config.cfg --work_dir crc ",
+  "args": [
+   "-c",
+   "--mode",
+   "hls",
+   "--config",
+   "E:\\CRCverilogHLS\\crc\\hls_config.cfg",
+   "--work_dir",
+   "crc"
+  ],
+  "iniFiles": [
+   {
+    "path": "E:/CRCverilogHLS\\crc\\hls_config.cfg",
+    "content": "part=xc7z020clg400-3\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=false\nsyn.file=E:/CRCverilogHLS/design.cpp\ntb.file=E:/CRCverilogHLS/testbench.cpp\ncsim.code_analyzer=0\nsyn.top=mykernel"
+   }
+  ],
+  "cwd": "E:\\CRCverilogHLS\\crc"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/20/25 23:06:05",
+ "timestampMillis": "1763660165238",
+ "status": {
+  "cmdId": "76d54290-1ca6-4fbf-8982-a99c59d64274",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "11/20/25 23:06:11",
+ "timestampMillis": "1763660171073",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_COMPILE",
+  "target": "TT_HW",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "mykernel",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "E:/CRCverilogHLS\\design.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2024.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "11/20/25 23:06:11",
+ "timestampMillis": "1763660171075",
+ "buildStep": {
+  "cmdId": "157e250a-3997-474d-825a-e98561ed9298",
+  "name": "",
+  "logFile": "E:/CRCverilogHLS\\crc\\crc\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "E:\\CRCverilogHLS\\crc"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/20/25 23:06:11",
+ "timestampMillis": "1763660171076",
+ "status": {
+  "cmdId": "157e250a-3997-474d-825a-e98561ed9298",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/20/25 23:06:11",
+ "timestampMillis": "1763660171077",
+ "report": {
+  "path": "E:/CRCverilogHLS\\crc\\crc\\hls\\hls_data.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/20/25 23:06:11",
+ "timestampMillis": "1763660171078",
+ "report": {
+  "path": "E:/CRCverilogHLS\\crc\\crc\\hls\\syn\\report\\csynth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/20/25 23:06:11",
+ "timestampMillis": "1763660171079",
+ "report": {
+  "path": "E:/CRCverilogHLS\\crc\\crc\\hls\\syn\\report\\csynth.xml",
+  "name": "",
+  "fileType": "XML",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/20/25 23:06:32",
+ "timestampMillis": "1763660192191",
+ "report": {
+  "path": "E:/CRCverilogHLS\\crc\\crc\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/20/25 23:06:32",
+ "timestampMillis": "1763660192192",
+ "report": {
+  "path": "E:/CRCverilogHLS\\crc\\crc\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/20/25 23:06:32",
+ "timestampMillis": "1763660192192",
+ "report": {
+  "path": "E:/CRCverilogHLS\\crc\\crc\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_SCHEDULE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/20/25 23:06:32",
+ "timestampMillis": "1763660192193",
+ "status": {
+  "cmdId": "157e250a-3997-474d-825a-e98561ed9298",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/20/25 23:06:32",
+ "timestampMillis": "1763660192341",
+ "status": {
+  "cmdId": "76d54290-1ca6-4fbf-8982-a99c59d64274",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/20/25 23:06:32",
+ "timestampMillis": "1763660192373",
+ "report": {
+  "path": "E:/CRCverilogHLS\\crc\\crc\\reports\\v++_compile_crc_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/20/25 23:06:32",
+ "timestampMillis": "1763660192373",
+ "report": {
+  "path": "E:/CRCverilogHLS\\crc\\crc\\reports\\.db\\v++_compile_crc_guidance.pb3",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

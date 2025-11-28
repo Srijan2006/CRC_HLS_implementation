@@ -1,0 +1,14 @@
+{
+  "0": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "design.cpp",
+    "fileloc": 3,
+    "instructions": 27,
+    "name": "mykernel",
+    "stores": {
+      "T": 1
+    },
+    "total_instructions": 27
+  }
+}

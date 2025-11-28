@@ -1,0 +1,226 @@
+<ENTRY>
+{
+ "thisFile": "E:/CRCverilogHLS\\crc\\crc\\crc.hlsrun_cosim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "11/20/25 23:18:02",
+ "timestampMillis": "1763660882482",
+ "buildStep": {
+  "cmdId": "b6a49eb2-e8b0-4452-8338-cbad135e6728",
+  "name": "vitis-run",
+  "logFile": "E:/CRCverilogHLS\\crc\\crc\\logs\\crc.steps.log",
+  "commandLine": "C:/Vitis/2024.2/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --cosim --config E:\\CRCverilogHLS\\crc\\hls_config.cfg --work_dir crc ",
+  "args": [
+   "--mode",
+   "hls",
+   "--cosim",
+   "--config",
+   "E:\\CRCverilogHLS\\crc\\hls_config.cfg",
+   "--work_dir",
+   "crc"
+  ],
+  "iniFiles": [],
+  "cwd": "E:\\CRCverilogHLS\\crc"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/20/25 23:18:02",
+ "timestampMillis": "1763660882482",
+ "status": {
+  "cmdId": "b6a49eb2-e8b0-4452-8338-cbad135e6728",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "11/20/25 23:18:08",
+ "timestampMillis": "1763660888463",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_RTL_COSIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "mykernel",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "E:/CRCverilogHLS\\design.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2024.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "11/20/25 23:18:08",
+ "timestampMillis": "1763660888465",
+ "buildStep": {
+  "cmdId": "4b9d37f0-7c5a-4fb1-8cf6-3920d9fabb9f",
+  "name": "",
+  "logFile": "E:/CRCverilogHLS\\crc\\crc\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "E:\\CRCverilogHLS\\crc"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/20/25 23:18:08",
+ "timestampMillis": "1763660888466",
+ "status": {
+  "cmdId": "4b9d37f0-7c5a-4fb1-8cf6-3920d9fabb9f",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/20/25 23:18:08",
+ "timestampMillis": "1763660888466",
+ "report": {
+  "path": "E:/CRCverilogHLS\\crc\\crc\\hls\\sim\\report\\mykernel_cosim.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_COSIMULATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/20/25 23:18:08",
+ "timestampMillis": "1763660888467",
+ "report": {
+  "path": "E:/CRCverilogHLS\\crc\\crc\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/20/25 23:18:08",
+ "timestampMillis": "1763660888467",
+ "report": {
+  "path": "E:/CRCverilogHLS\\crc\\crc\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH_COSIM",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/20/25 23:18:08",
+ "timestampMillis": "1763660888468",
+ "report": {
+  "path": "E:/CRCverilogHLS\\crc\\crc\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_TIMELINE_TRACE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/20/25 23:18:08",
+ "timestampMillis": "1763660888468",
+ "report": {
+  "path": "E:/CRCverilogHLS\\crc\\crc\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_WAVE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/20/25 23:18:55",
+ "timestampMillis": "1763660935696",
+ "status": {
+  "cmdId": "4b9d37f0-7c5a-4fb1-8cf6-3920d9fabb9f",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/20/25 23:18:55",
+ "timestampMillis": "1763660935816",
+ "status": {
+  "cmdId": "b6a49eb2-e8b0-4452-8338-cbad135e6728",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/20/25 23:18:55",
+ "timestampMillis": "1763660935817",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/20/25 23:18:55",
+ "timestampMillis": "1763660935817",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

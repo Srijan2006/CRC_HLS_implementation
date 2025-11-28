@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "E:/CRCverilogHLS\\crc\\crc\\crc.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "11/20/25 23:05:29",
+ "timestampMillis": "1763660129063",
+ "buildStep": {
+  "cmdId": "6c49c124-3f00-4129-9485-c1bf376b5e50",
+  "name": "vitis-run",
+  "logFile": "E:/CRCverilogHLS\\crc\\crc\\logs\\crc.steps.log",
+  "commandLine": "C:/Vitis/2024.2/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config E:\\CRCverilogHLS\\crc\\hls_config.cfg --work_dir crc ",
+  "args": [
+   "--mode",
+   "hls",
+   "--csim",
+   "--config",
+   "E:\\CRCverilogHLS\\crc\\hls_config.cfg",
+   "--work_dir",
+   "crc"
+  ],
+  "iniFiles": [],
+  "cwd": "E:\\CRCverilogHLS\\crc"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/20/25 23:05:29",
+ "timestampMillis": "1763660129063",
+ "status": {
+  "cmdId": "6c49c124-3f00-4129-9485-c1bf376b5e50",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "11/20/25 23:05:34",
+ "timestampMillis": "1763660134623",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "E:/CRCverilogHLS\\design.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2024.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "11/20/25 23:05:34",
+ "timestampMillis": "1763660134625",
+ "buildStep": {
+  "cmdId": "1431aaee-f023-4e24-a617-5b8058abf2ff",
+  "name": "",
+  "logFile": "E:/CRCverilogHLS\\crc\\crc\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "E:\\CRCverilogHLS\\crc"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/20/25 23:05:34",
+ "timestampMillis": "1763660134625",
+ "status": {
+  "cmdId": "1431aaee-f023-4e24-a617-5b8058abf2ff",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/20/25 23:05:41",
+ "timestampMillis": "1763660141998",
+ "status": {
+  "cmdId": "1431aaee-f023-4e24-a617-5b8058abf2ff",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/20/25 23:05:42",
+ "timestampMillis": "1763660142173",
+ "status": {
+  "cmdId": "6c49c124-3f00-4129-9485-c1bf376b5e50",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/20/25 23:05:42",
+ "timestampMillis": "1763660142173",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/20/25 23:05:42",
+ "timestampMillis": "1763660142173",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

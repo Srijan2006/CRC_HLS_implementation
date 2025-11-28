@@ -1,0 +1,27 @@
+[
+  {
+    "directory": "E:\\CRCverilogHLS\\crc",
+    "arguments": [
+      "C:\\Vitis\\2024.2\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Vitis\\2024.2\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Vitis\\2024.2\\common\\technology\\autopilot",
+      "-fhlstoplevel=mykernel",
+      "-c",
+      "E:/CRCverilogHLS/design.cpp"
+    ],
+    "file": "E:/CRCverilogHLS/design.cpp"
+  },
+  {
+    "directory": "E:\\CRCverilogHLS\\crc",
+    "arguments": [
+      "C:\\Vitis\\2024.2\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Vitis\\2024.2\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\Vitis\\2024.2\\include",
+      "-c",
+      "E:/CRCverilogHLS/testbench.cpp"
+    ],
+    "file": "E:/CRCverilogHLS/testbench.cpp"
+  }
+]
